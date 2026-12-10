@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Grandview Partners</title>
+<meta name="description" content="Contact Grandview Partners to book a consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className+=" js"</script>
+</head>
+
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">Grandview <span>Partners</span></a>
+   <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+   <label for="nav-toggle" class="nav-btn"></label>
+
+<nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="listings.html">Listings</a><a href="stories.html">Client Stories</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</div></header>
+
+<main>
+<div class="page-hero" style="--img:url(images/tour.jpg);--pos:center 6%;min-height:68vh"><div class="wrap"><h1>Contact</h1><p class="lede">Tell us a little about what you're looking for. A partner will reply within one business day.</p></div></div>
+<section><div class="wrap split top">
+
+<form action="#" method="post" novalidate data-contact>
+   <div class="form-grid">
+   <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+   <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+   <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="field"><label for="topic">I'm interested in</label><select id="topic" name="topic"><option>Buying</option><option>Selling</option><option>A valuation</option><option>Something else</option></select></div>
+</div>
+
+<div class="field"><label for="msg">Message</label><textarea id="msg" name="message"></textarea></div>
+<button class="btn" type="submit">Send message</button>
+
+</form>
+<div><h2>Our office</h2>
+<p>218 Summit Avenue<br>Harlow Ridge, CA 95000</p>
+<p>Monday to Friday, 9 am to 6 pm<br>Saturday by appointment</p>
+<p><a href="tel:5555550142">(555) 555-0142</a><br><a href="mailto:hello@grandviewpartners.example">hello@grandviewpartners.example</a></p></div>
+</section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+   <div><a class="brand" href="index.html">Grandview Partners</a><p>Fine residential real estate.</p></div>
+   <div><p>Explore</p><ul><li><a href="index.html">Home</a></li><li><a href="listings.html">Listings</a></li><li><a href="stories.html">Client Stories</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><p>Visit</p><p>218 Summit Avenue<br>Harlow Ridge, CA 95000</p><p><a href="tel:5555550142">(555) 555-0142</a></p></div>
+</div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

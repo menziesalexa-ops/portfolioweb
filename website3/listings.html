@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listings | Grandview Partners</title>
+<meta name="description" content="Current homes for sale from Grandview Partners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className+=" js"</script>
+</head>
+
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">Grandview <span>Partners</span></a>
+
+   <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+   <label for="nav-toggle" class="nav-btn"></label>
+
+<nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="listings.html" aria-current="page">Listings</a><a href="stories.html">Client Stories</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+</div></header>
+
+<main>
+<div class="page-hero" style="--img:url(images/tudor-manor.jpg)"><div class="wrap"><h1>Listings</h1><p class="lede">Six homes currently available. New properties are shown privately before they reach the public market.</p></div></div>
+<section><div class="wrap">
+
+<form class="filters" aria-label="Filter listings">
+   <div><label for="loc">Location</label><select id="loc" name="loc"><option value="">Any area</option><option>Harlow Ridge</option><option>Shoreline</option><option>Ridgeline</option></select></div>
+   <div><label for="price">Price</label><select id="price" name="price"><option value="">Any price</option><option value="0-3000000">Under $3M</option><option value="3000000-6000000">$3M to $6M</option><option value="6000000-">$6M and above</option></select></div>
+   <div><label for="beds">Bedrooms</label><select id="beds" name="beds"><option value="">Any</option><option value="4">4+</option><option value="5">5+</option><option value="6">6+</option></select></div>
+   <div><label for="type">Setting</label><select id="type" name="setting"><option value="">All homes</option><option>Coastal</option><option>Estate</option><option>Mountain</option></select></div>
+<button class="btn ghost" type="reset">Clear</button>
+</form>
+
+<p class="count" aria-live="polite">6 homes</p>
+   <div class="grid"><article class="listing" data-area="Harlow Ridge" data-price="4200000" data-beds="7" data-setting="Estate"><a href="contact.html"><div class="frame"><img src="images/stone-manor.jpg" alt="Stone manor with a balconied facade and manicured lawn" loading="lazy"></div><p class="price">$4,200,000</p><p class="addr">31 Fairmont Crescent</p><p class="specs">7 bed · 6 bath · 8,100 sq ft</p></a></article><article class="listing" data-area="Harlow Ridge" data-price="3725000" data-beds="6" data-setting="Estate"><a href="contact.html"><div class="frame"><span class="tag new">Just listed</span><img src="images/hillside-estate.jpg" alt="Two-story residence with terraces and a pool beneath the hills" loading="lazy"></div><p class="price">$3,725,000</p><p class="addr">26 Vista Hills Road</p><p class="specs">6 bed · 5 bath · 5,900 sq ft</p></a></article><article class="listing" data-area="Harlow Ridge" data-price="3380000" data-beds="6" data-setting="Estate"><a href="contact.html"><div class="frame"><img src="images/pool-mansion.jpg" alt="Columned white residence with a lit pool at dusk" loading="lazy"></div><p class="price">$3,380,000</p><p class="addr">12 Wexley Park</p><p class="specs">6 bed · 5 bath · 6,200 sq ft</p></a></article><article class="listing" data-area="Shoreline" data-price="2890000" data-beds="5" data-setting="Coastal"><a href="contact.html"><div class="frame"><img src="images/med-villa.jpg" alt="Stone villa with an infinity pool glowing at twilight" loading="lazy"></div><p class="price">$2,890,000</p><p class="addr">90 Palmetto Drive</p><p class="specs">5 bed · 4 bath · 4,800 sq ft</p></a></article><article class="listing" data-area="Harlow Ridge" data-price="6400000" data-beds="7" data-setting="Estate"><a href="contact.html"><div class="frame"><span class="tag new">Just listed</span><img src="images/georgian-estate.jpg" alt="Stone Georgian manor with chimneys and a striped front lawn" loading="lazy"></div><p class="price">$6,400,000</p><p class="addr">5 Hawthorne Green</p><p class="specs">7 bed · 8 bath · 9,200 sq ft</p></a></article><article class="listing" data-area="Ridgeline" data-price="3950000" data-beds="6" data-setting="Mountain"><a href="contact.html"><div class="frame"><span class="tag new">Just listed</span><img src="images/lodge.jpg" alt="Mountain lodge glowing at sunset among autumn aspens" loading="lazy"></div><p class="price">$3,950,000</p><p class="addr">7 Ridgeline Court</p><p class="specs">6 bed · 6 bath · 6,800 sq ft</p></a></article></div>
+<p class="none" hidden>No homes match those filters. Try widening your search.</p>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+   <div><a class="brand" href="index.html">Grandview Partners</a><p>Fine residential real estate.</p></div>
+   <div><p>Explore</p><ul><li><a href="index.html">Home</a></li><li><a href="listings.html">Listings</a></li><li><a href="stories.html">Client Stories</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><p>Visit</p><p>218 Summit Avenue<br>Harlow Ridge, CA 95000</p><p><a href="tel:5555550142">(555) 555-0142</a></p></div>
+</div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

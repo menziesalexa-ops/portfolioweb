@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse Alexa Designs' portfolio of logos, brand identities, drink labels, and packaging created for small businesses and local creatives.">
+<title>Portfolio | Alexa Designs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="site-title"><a href="index.html">Alexa Designs</a></p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<article>
+
+  <section id="portfolio-intro">
+    <h1>Portfolio</h1>
+    <p class="lead">A look at the work.</p>
+    <p>Every project starts the same way: with a conversation. I sit down with a client, ask a lot of questions, and try to understand not just what they need, but why they need it. From there, the design work becomes less about guessing and more about translating something real, a personality, a mission, or a product into a visual language people can recognize and remember.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Browse everything in one place, or use the buttons to filter by type of project. Select any image to view it larger.</p>
+
+    <div class="filter-bar" role="group" aria-label="Filter the gallery by project type" hidden>
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="packaging" aria-pressed="false">Packaging</button>
+      <button type="button" class="filter-btn" data-filter="logos" aria-pressed="false">Logos</button>
+      <button type="button" class="filter-btn" data-filter="vegetables" aria-pressed="false">Vegetable Stickers</button>
+      <button type="button" class="filter-btn" data-filter="type" aria-pressed="false">Type Stickers</button>
+      <button type="button" class="filter-btn" data-filter="currency" aria-pressed="false">Currency Redesign</button>
+    </div>
+    <p id="filterStatus" class="filter-status" aria-live="polite"></p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item tile-wide" data-category="packaging">
+        <figure>
+          <img src="images/DrinkLabelWinter.jpg" alt="Product label for Blushed Peppermint Mocha, a limited-edition drink, with a white milk splash over a brown background, peppermint candies, holly leaves, and a nutrition facts panel." width="300" height="200">
+          <figcaption><strong>Blushed Peppermint Mocha</strong><span class="caption-detail"> - a festive limited-edition drink label with peppermint, chocolate, and holiday-inspired artwork.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="packaging">
+        <figure>
+          <img src="images/DrinkLabelPeach.jpg" alt="Product label for Blushed Peach Milk with a hand-drawn logo, illustrated peaches, and splashing milk on a pale yellow background beside a nutrition facts panel." width="300" height="200">
+          <figcaption><strong>Blushed Peach Milk</strong><span class="caption-detail"> - a playful illustrated label featuring peaches and splashing milk.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-tall" data-category="logos">
+        <figure>
+          <img src="images/GreenKeyLogo.jpg" alt="Logo of a dark green keyhole shape decorated with black vines and colorful string lights, set in a gray frame." width="185" height="300">
+          <figcaption><strong>Green Key Logo</strong><span class="caption-detail"> - a whimsical green, keyhole-shaped graphic decorated with colorful string lights.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-tall" data-category="logos">
+        <figure>
+          <img src="images/LilliesKeyLogo.jpg" alt="Logo of orange and yellow lilies in bloom against a pink and yellow background, framed by a light gray keyhole shape." width="200" height="300">
+          <figcaption><strong>Lilies Key Logo</strong><span class="caption-detail"> - lilies in bloom, framed by a keyhole.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item" data-category="vegetables">
+        <figure>
+          <img src="images/fennel-sticker_orig.png" alt="Illustration of a fennel bulb sticker character with pale green petals, tall green stalks topped with a tiny pink bow, and two oval eyes." width="400" height="400">
+          <figcaption><strong>Fennel</strong><span class="caption-detail"> - a pale green bulb with a tiny pink bow on one stalk.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item" data-category="vegetables">
+        <figure>
+          <img src="images/bell-pepper_orig.png" alt="Illustration of a pale yellow-green bell pepper sticker character wearing a monocle, with sleepy eyes and a small frown." width="400" height="400">
+          <figcaption><strong>Bell Pepper</strong><span class="caption-detail"> - a distinguished pepper with a monocle and a small frown.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item" data-category="vegetables">
+        <figure>
+          <img src="images/leek-sticker_orig.png" alt="Illustration of a leek sticker character leaning to one side, with closed eyes, a small smile, and long green leaves." width="400" height="400">
+          <figcaption><strong>Leek</strong><span class="caption-detail"> - a cheerful, relaxed leek with its eyes closed.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item" data-category="type">
+        <figure>
+          <img src="images/Sticker-1-100.jpg" alt="Die-cut sticker reading FEARLESS in bold black italic letters across a gray fanged mouth with orange accents and a pink outline." width="360" height="288">
+          <figcaption><strong>Fearless</strong><span class="caption-detail"> - bold italic lettering across a fanged mouth.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="type">
+        <figure>
+          <img src="images/Sticker-3-100.jpg" alt="Heart-shaped sticker reading Attitude in pink script lettering with two small sparkles and a thin pink outline." width="360" height="288">
+          <figcaption><strong>Attitude</strong><span class="caption-detail"> - pink script lettering inside a heart.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="type">
+        <figure>
+          <img src="images/Sticker-2-100.jpg" alt="Spiky die-cut sticker reading ACCIDENTALLY ON PURPOSE in mint green block letters over a black and gray bat-like shape." width="360" height="288">
+          <figcaption><strong>Accidentally On Purpose</strong><span class="caption-detail"> - mint block lettering over a spiky black shape.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="currency">
+        <figure>
+          <img src="images/bill2-front-100.jpg" alt="Front of a redesigned 50 yuan banknote in pink, with the words Legal Tender and CHINA beside a lace-patterned panel, a large 50, a portrait of a woman with long brown hair, and serial number SN65-951119." width="465" height="210">
+          <figcaption><strong>50 Yuan (Front)</strong><span class="caption-detail"> - a pink banknote redesign with a lace panel and a portrait.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="currency">
+        <figure>
+          <img src="images/bill2-back-100.jpg" alt="Back of a redesigned 50 yuan banknote in pink, with large faint lettering, a circular photo of a five-member group posing on stage, scattered white bubbles, and the words fifty yuan and 2023." width="465" height="210">
+          <figcaption><strong>50 Yuan (Back)</strong><span class="caption-detail"> - the reverse side, featuring a circular group photo and the denomination in script.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="currency">
+        <figure>
+          <img src="images/bill3-front-100.jpg" alt="Front of a redesigned 100 yuan banknote in gray, with the words Legal Tender and CHINA beside a lace-patterned panel, a large 100, a portrait of a woman with long light hair in a black top, and serial number SN01-294253." width="465" height="210">
+          <figcaption><strong>100 Yuan (Front)</strong><span class="caption-detail"> - a gray banknote redesign with a lace panel and a portrait.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-item tile-wide" data-category="currency">
+        <figure>
+          <img src="images/bill3-back-100.jpg" alt="Back of a redesigned 100 yuan banknote in gray, with large faint lettering, a circular photo of five people posing in casual clothes, scattered white bubbles, and the words one-hundred yuan and 2026." width="465" height="210">
+          <figcaption><strong>100 Yuan (Back)</strong><span class="caption-detail"> - the reverse side, featuring a circular group photo and the denomination in script.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="branding-identity">
+    <h2>Branding & Identity</h2>
+    <p>Branding work is where I spend most of my energy, because it's the foundation everything else gets built on. This includes:</p>
+    <ul>
+      <li>Logo design and logo systems</li>
+      <li>Color palettes and typography pairings</li>
+      <li>Brand guidelines and style sheets</li>
+      <li>Business cards, letterhead, and other identity touch points</li>
+    </ul>
+    <p>A strong brand identity should feel consistent whether someone sees it on a storefront window, an Instagram post, or a coffee cup. I focus on making sure every piece works together, not just individually.</p>
+
+  </section>
+
+  <section id="packaging-visual-systems">
+    <h2>Packaging & Visual Systems</h2>
+    <p>Packaging is often a customer's first physical experience of a brand, so it deserves just as much thought as a logo. I design labels, boxes, and tags that feel cohesive with the rest of your identity. I also build visual systems, which are simple sets of rules for color, type, spacing, and imagery, so you can keep creating new materials that always look like they belong together.</p>
+  </section>
+
+  <section id="see-more">
+    <h2>Want to See More?</h2>
+    <p>This page only shows a portion of what I've worked on. If you'd like to see additional samples, or if you have a specific type of project in mind, reach out, I'm always happy to share more.</p>
+  </section>
+
+  <footer>
+    <h2>Have an idea? Let's make it real.</h2>
+    <p><a class="btn" href="contact.html">Start a project</a></p>
+  </footer>
+</article>
+</main>
+</body>
+</html>
